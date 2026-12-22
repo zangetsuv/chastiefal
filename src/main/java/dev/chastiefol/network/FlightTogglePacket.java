@@ -2,6 +2,7 @@ package dev.chastiefol.network;
 
 import dev.chastiefol.ChastiefolMod;
 import dev.chastiefol.content.ModContent;
+import dev.chastiefol.item.ChastiefolItem;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraftforge.network.NetworkEvent;
@@ -23,6 +24,7 @@ public record FlightTogglePacket() {
         context.enqueueWork(() -> {
             ServerPlayer player = context.getSender();
             if (player == null || !player.getMainHandItem().is(ModContent.CHASTIEFOL.get())
+                    || ChastiefolItem.getFormIndex(player.getMainHandItem()) != 0
                     || player.isCreative() || player.isSpectator() || player.isPassenger() || player.isFallFlying()
                     || player.getCooldowns().isOnCooldown(ModContent.CHASTIEFOL.get())) return;
 
