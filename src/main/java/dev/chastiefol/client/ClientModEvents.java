@@ -18,10 +18,15 @@ public final class ClientModEvents {
     }
 
     @SubscribeEvent
+    public static void registerLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
+        event.registerLayerDefinition(FairyWingsModel.LAYER, FairyWingsModel::createLayer);
+    }
+
+    @SubscribeEvent
     public static void addPlayerLayers(EntityRenderersEvent.AddLayers event) {
         for (String skin : event.getSkins()) {
             if (event.getSkin(skin) instanceof PlayerRenderer renderer) {
-                renderer.addLayer(new SpearRidingLayer(renderer));
+                renderer.addLayer(new FairyWingsLayer(renderer, event.getContext().bakeLayer(FairyWingsModel.LAYER)));
             }
         }
     }
