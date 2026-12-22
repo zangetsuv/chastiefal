@@ -3,9 +3,9 @@ package dev.chastiefol.client;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import dev.chastiefol.ChastiefolMod;
+import dev.chastiefol.content.ModContent;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.MultiBufferSource;
-import net.minecraft.client.renderer.entity.RenderLayerParent;
 import net.minecraft.client.renderer.entity.layers.RenderLayer;
 import net.minecraft.client.renderer.entity.player.PlayerRenderer;
 import net.minecraft.client.player.AbstractClientPlayer;
@@ -27,7 +27,9 @@ public final class FairyWingsLayer extends RenderLayer<AbstractClientPlayer, Pla
     public void render(PoseStack poseStack, MultiBufferSource buffers, int packedLight,
                        AbstractClientPlayer player, float limbSwing, float limbSwingAmount,
                        float partialTick, float ageInTicks, float netHeadYaw, float headPitch) {
-        if (!player.isFallFlying() || player.isInvisible()) return;
+        boolean holdingChastiefol = player.getMainHandItem().is(ModContent.CHASTIEFOL.get())
+                || player.getOffhandItem().is(ModContent.CHASTIEFOL.get());
+        if (!player.getAbilities().flying || !holdingChastiefol || player.isInvisible()) return;
 
         model.setupAnim(player, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch);
         poseStack.pushPose();
