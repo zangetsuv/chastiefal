@@ -22,6 +22,6 @@ public final class ModNetwork {
         if (registered) return;
         registered = true;
         CHANNEL.registerMessage(0, ChangeFormPacket.class, ChangeFormPacket::encode, ChangeFormPacket::decode, ChangeFormPacket::handle);
-        CHANNEL.registerMessage(1, FlightTogglePacket.class, FlightTogglePacket::encode, FlightTogglePacket::decode, FlightTogglePacket::handle);
+        CHANNEL.registerMessage(1, ToggleFlightPacket.class, ToggleFlightPacket::encode, ToggleFlightPacket::decode, ToggleFlightPacket::handle);
     }
 }
