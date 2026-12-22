@@ -56,10 +56,8 @@ public final class FormWheelScreen extends Screen {
             onClose();
             return;
         }
-        if (!ModKeybinds.OPEN_WHEEL.isDown()) {
-            commitSelection();
-            onClose();
-        }
+        // Keep the wheel open until the configured key is actually released.
+        // keyReleased() commits the hovered form and closes the screen.
     }
 
     private void commitSelection() {

@@ -2,6 +2,7 @@ package dev.chastiefol.common;
 
 import dev.chastiefol.ChastiefolMod;
 import dev.chastiefol.content.ModContent;
+import dev.chastiefol.item.ChastiefolItem;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraftforge.event.TickEvent;
@@ -22,6 +23,7 @@ public final class SpearFlightEvents {
         if (!player.getPersistentData().getBoolean(FLIGHT_TAG)) return;
 
         boolean validFlight = player.getMainHandItem().is(ModContent.CHASTIEFOL.get())
+                && ChastiefolItem.getFormIndex(player.getMainHandItem()) == 0
                 && player.isAlive() && !player.isPassenger() && !player.isFallFlying()
                 && !player.isCreative() && !player.isSpectator();
         if (!validFlight) {

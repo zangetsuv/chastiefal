@@ -3,6 +3,7 @@ package dev.chastiefol.client;
 import com.mojang.blaze3d.platform.InputConstants;
 import dev.chastiefol.ChastiefolMod;
 import dev.chastiefol.content.ModContent;
+import dev.chastiefol.item.ChastiefolItem;
 import dev.chastiefol.network.FlightTogglePacket;
 import dev.chastiefol.network.ModNetwork;
 import net.minecraft.client.KeyMapping;
@@ -61,8 +62,9 @@ public final class ModKeybinds {
             }
 
             boolean holdingSpear = player.getMainHandItem().is(ModContent.CHASTIEFOL.get());
+            boolean flightForm = holdingSpear && ChastiefolItem.getFormIndex(player.getMainHandItem()) == 0;
             long now = System.currentTimeMillis();
-            if (!holdingSpear) {
+            if (!flightForm) {
                 wasSpaceDown = minecraft.options.keyJump.isDown();
                 lastSpacePress = 0;
                 lastFlightToggle = 0;
