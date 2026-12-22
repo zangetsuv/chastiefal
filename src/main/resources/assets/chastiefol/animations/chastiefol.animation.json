@@ -1,0 +1,105 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.chastiefol.spear": {
+      "loop": true,
+      "animation_length": 2.0,
+      "bones": {
+        "form_spear": {
+          "rotation": {"0.0":[0,0,0],"1.0":[0,0,3],"2.0":[0,0,0]},
+          "position": {"0.0":[0,0,0],"1.0":[0,0.2,0],"2.0":[0,0,0]}
+        }
+      }
+    },
+    "animation.chastiefol.guardian": {
+      "loop": true,
+      "animation_length": 2.4,
+      "bones": {
+        "form_guardian": {
+          "rotation": {"0.0":[0,0,-2],"1.2":[0,0,2],"2.4":[0,0,-2]},
+          "position": {"0.0":[0,0,0],"1.2":[0,0.25,0],"2.4":[0,0,0]}
+        }
+      }
+    },
+    "animation.chastiefol.fossilization": {
+      "loop": true,
+      "animation_length": 1.4,
+      "bones": {
+        "form_fossil": {"rotation":{"0.0":[0,0,0],"0.7":[0,0,1],"1.4":[0,0,0]}}
+      }
+    },
+    "animation.chastiefol.sunflower": {
+      "loop": true,
+      "animation_length": 3.0,
+      "bones": {
+        "form_sunflower": {
+          "rotation": {"0.0":[0,0,-2],"1.5":[0,0,2],"3.0":[0,0,-2]},
+          "scale": {"0.0":[1,1,1],"1.5":[1.04,1.04,1.04],"3.0":[1,1,1]}
+        }
+      }
+    },
+    "animation.chastiefol.increase": {
+      "loop": true,
+      "animation_length": 1.2,
+      "bones": {
+        "form_increase": {"rotation":{"0.0":[0,0,-3],"0.6":[0,0,3],"1.2":[0,0,-3]}}
+      }
+    },
+    "animation.chastiefol.cloth": {
+      "loop": true,
+      "animation_length": 2.8,
+      "bones": {
+        "form_cloth": {
+          "rotation": {"0.0":[0,0,-2],"1.4":[0,0,2],"2.8":[0,0,-2]},
+          "position": {"0.0":[0,-0.2,0],"1.4":[0,0.2,0],"2.8":[0,-0.2,0]}
+        }
+      }
+    },
+    "animation.chastiefol.luminosity": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "form_luminosity": {
+          "rotation": {"0.0":[0,0,-1],"0.5":[0,0,1],"1.0":[0,0,-1]},
+          "scale": {"0.0":[1,1,1],"0.5":[1.03,1.03,1.03],"1.0":[1,1,1]}
+        }
+      }
+    },
+    "animation.chastiefol.pollen_garden": {
+      "loop": true,
+      "animation_length": 3.6,
+      "bones": {
+        "form_pollen": {
+          "rotation": {"0.0":[0,0,-1],"1.8":[0,0,1],"3.6":[0,0,-1]},
+          "scale": {"0.0":[1,1,1],"1.8":[1.02,1.02,1.02],"3.6":[1,1,1]}
+        }
+      }
+    },
+    "animation.chastiefol.transform": {
+      "animation_length": 0.7,
+      "bones": {
+        "form_spear":{"scale":{"0.0":[0,0,0],"0.22":[1.15,1.15,1.15],"0.45":[1,1,1]}},
+        "form_guardian":{"scale":{"0.0":[0,0,0],"0.22":[1.15,1.15,1.15],"0.45":[1,1,1]}},
+        "form_fossil":{"scale":{"0.0":[0,0,0],"0.22":[1.15,1.15,1.15],"0.45":[1,1,1]}},
+        "form_sunflower":{"scale":{"0.0":[0,0,0],"0.22":[1.15,1.15,1.15],"0.45":[1,1,1]}},
+        "form_increase":{"scale":{"0.0":[0,0,0],"0.22":[1.15,1.15,1.15],"0.45":[1,1,1]}},
+        "form_cloth":{"scale":{"0.0":[0,0,0],"0.22":[1.15,1.15,1.15],"0.45":[1,1,1]}},
+        "form_luminosity":{"scale":{"0.0":[0,0,0],"0.22":[1.15,1.15,1.15],"0.45":[1,1,1]}},
+        "form_pollen":{"scale":{"0.0":[0,0,0],"0.22":[1.15,1.15,1.15],"0.45":[1,1,1]}}
+      }
+    },
+    "animation.chastiefol.attack": {
+      "animation_length": 0.42,
+      "bones": {
+        "form_spear":{"rotation":{"0.0":[0,0,0],"0.12":[-28,0,0],"0.28":[34,0,0],"0.42":[0,0,0]}},
+        "form_guardian":{"rotation":{"0.0":[0,0,0],"0.14":[-18,0,0],"0.3":[22,0,0],"0.42":[0,0,0]}},
+        "form_fossil":{"rotation":{"0.0":[0,0,0],"0.12":[-24,0,0],"0.28":[30,0,0],"0.42":[0,0,0]}},
+        "form_sunflower":{"scale":{"0.0":[1,1,1],"0.18":[1.2,1.2,1.2],"0.42":[1,1,1]}},
+        "form_increase":{"rotation":{"0.0":[0,0,0],"0.12":[-18,0,0],"0.28":[28,0,0],"0.42":[0,0,0]}},
+        "form_cloth":{"rotation":{"0.0":[0,0,0],"0.16":[-12,0,0],"0.32":[12,0,0],"0.42":[0,0,0]}},
+        "form_luminosity":{"scale":{"0.0":[1,1,1],"0.14":[1.22,1.22,1.22],"0.42":[1,1,1]}},
+        "form_pollen":{"scale":{"0.0":[1,1,1],"0.2":[1.15,1.15,1.15],"0.42":[1,1,1]}}
+      }
+    }
+  }
+}
